@@ -1,0 +1,28 @@
+flutter_icons:
+  # Platform targets
+  android: "launcher_icon"
+  ios: true
+
+  # Path to yoassets/imur icon image (must be PNG, ideally 1024x1024 or 2048x2048)
+  image_path: "assets/icon/logo1.png"
+
+  # Adaptive icon settings (Android 8.0 Pie and above)
+  adaptive_icon_background: "#ffffff"  # Background color for adaptive iconwhere flutter  adaptive_icon_foreground: "assets/icon/logo1.png"
+
+  # OPTIONAL: Uncomment below if you want different icons for iOS and Android
+  # image_path_ios: "assets/images/logo_ios.png"
+  # image_path_android: "assets/images/logo_android.png"
+
+  # OPTIONAL: Monochrome icon for dynamic color theming (Android 12+)
+  # adaptive_icon_monochrome_image: "assets/images/logo_monochrome.png"
+
+  # OPTIONAL: Custom folder names
+  # android_adaptive_round_icon: "rounded_launcher_icon"  # Icon variant for rounded devices
+
+  # OPTIONAL: Min SDK version (usually not needed)
+  # min_sdk_android: 16
+
+# Notes:
+# 1. Place your logo.png in: assets/images/logo.png
+# 2. After updating this file, run: flutter pub run flutter_launcher_icons
+# 3. To verify: Check android/app/src/main/res/mipmap-*/ and ios/Runner/Assets.xcassets/
